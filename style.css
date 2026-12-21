@@ -5,6 +5,7 @@ body{
     font-family: Arial, sans-serif;
     border-radius: 10px;
     overflow-x: hidden;
+    box-sizing: border-box;
 }
 .logo{
     padding-left: 16px;
@@ -66,7 +67,7 @@ font-weight: bold;
 .education{
     background-color:#ecfdf5;
     
-    display: block;
+    
 
 }
 .education h3{
@@ -80,7 +81,7 @@ font-weight: bold;
 .list-term{
     margin-left: 40px;
     height: 250px;
-    position: sticky;
+    position: static;
 
     
     
@@ -141,7 +142,11 @@ margin-bottom: 40px;
     margin-right: 35px;
     height:65px;
 }
-
+@media (max-width: 768px) {
+    .list-term{
+        position: static;
+    }
+}
     
 
 
