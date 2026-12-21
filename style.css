@@ -80,6 +80,8 @@ font-weight: bold;
 .list-term{
     margin-left: 40px;
     height: 250px;
+    position: sticky;
+
     
     
 
