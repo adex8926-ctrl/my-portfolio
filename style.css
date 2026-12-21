@@ -73,6 +73,10 @@ font-weight: bold;
     
 
 }
+@media screen and (max-width:768px){
+    height:;
+    
+}
 .education h3{
     
     clear: both;
@@ -145,11 +149,7 @@ margin-bottom: 40px;
     margin-right: 35px;
     height:65px;
 }
-@media (max-width: 768px) {
-    .list-term{
-        position: static;
-    }
-}
-    -
+
+    
 
 
