@@ -66,6 +66,9 @@ font-weight: bold;
 }
 .education{
     background-color:#ecfdf5;
+    height: auto;
+    padding: 20px;
+    margin-top: 30px;
     
     
 
@@ -79,8 +82,8 @@ font-weight: bold;
     color: #38bdf8;
 }
 .list-term{
-    margin-left: 40px;
-    height: 250px;
+    margin-left: 10px;
+    height: auto;
     position: static;
 
     
@@ -147,6 +150,6 @@ margin-bottom: 40px;
         position: static;
     }
 }
-    
+    -
 
 
