@@ -55,10 +55,7 @@ nav{
 .list-link a{
     text-decoration: none;
     justify-content: center;
-    color: blue;
-    border-style: solid;
-    border-radius: 10px;
-    border-width: 25px;
+    color: blue
     background-color: #38bdf8;
 
     
