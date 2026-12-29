@@ -11,16 +11,18 @@
         
         <div class="head">
             <h1 class="logo">Wellcome To My Portfolio</h1>
+
             <nav>
-                <ul class="list-link">
+                <ul id="nav-link">
                     <li><a href="#home">Home</a></li>
-                    <li><a href="#about me">About Me</a></li>
+                    <li><a href="#about-me">About Me</a></li>
                     <li><a href="#contact">Contact</a></li>
                     <li><a href="#education">Education</a></li>
                     <li><a href="#skill">Skill</a></li>
                 </ul>
             </nav>
-            <section class="comman" id="home">
+        </header>
+            <section class="home" id="home">
             <h2 class="subtitle">HI&#128075</h2>
             <img class="image" src="image/adane.jpg" alt="see photo">
 
@@ -40,7 +42,7 @@
         </section>
 
         </div>
-        <section class="about" id="about me">
+        <section class="about" id="about-me">
             <h3>About Me</h3>
             
             <p>iam an undergraduate software engimneering student<br> intersted in buliding createive and
@@ -57,22 +59,20 @@
             <li>C++</li>
         </ul>
         </div>
-        <h3 class="contact" id="contact">Contact</h3>
-        <form class="form">
-            <input type="email" name="email" placeholder=" your email" required><br>
-            <br>
-            <input type="text" name="name" placeholder=" your name" required><br>
-            <br>
-            <textarea name="message" id="" placeholder=" your message---"></textarea><br>
-            <a href="#">sent message</a>
+        <section class="contact" id="contact">
+        <h3>Contact</h3>
+        <form  id="contact-form">
+            <input type="email" id="email" placeholder=" your email" required>
+            <input type="text" id="name" placeholder=" your name" required>
+            <textarea id="message" id="" placeholder=" your message" required></textarea>
+            <button type="submit">send your message</a>
         </form>
-        <footer class="fott">
+        </section>
+        <footer>
             <p> &copy 2026 adane girmay</p>
         </footer>
-
-
+        <script src="scripts.js"</script>
     
-
-</body>
-</html>
-    
+        
+    </body>
+    </html>
